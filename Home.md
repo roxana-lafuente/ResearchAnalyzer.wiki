@@ -11,12 +11,12 @@ Open-source python API under GNU license for automation of ResearchLoggers' logs
 
 
 ## Authors
-Roxana Lafuente
+- Roxana Lafuente
 
 
 
 ## Contributors
-Miguel Lemos
+- Miguel Lemos
 
 
 
